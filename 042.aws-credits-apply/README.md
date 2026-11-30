@@ -16,9 +16,14 @@ Management Account で適用すれば、Organization の Credit Sharing 設定�
 │   └── apply_credits.py   # メインスクリプト
 ├── config/
 │   └── credits.csv        # 適用するクレジットコード一覧
+├── src/
+│   ├── architecture.drawio    # アーキテクチャ図
+│   └── architecture.svg       # アーキテクチャ図（SVG）
 ├── tests/
 │   ├── test-spec.md           # 単体テスト仕様書
 │   └── test_apply_credits.py  # 単体テスト
+├── .env.example           # 環境変数のサンプル
+├── pytest.ini             # pytest 設定
 └── logs/                  # 実行結果ログ（自動生成）
 ```
 
