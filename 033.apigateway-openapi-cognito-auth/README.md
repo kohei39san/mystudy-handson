@@ -4,12 +4,12 @@
 
 このプロジェクトは、OpenAPI定義書を使用してAPI Gatewayを構築し、Cognito認証とLambdaオーソライザーによる役割ベースのアクセス制御を実装します。
 
-**038.apigateway-rest-apiの機能を統合済み：**
-- OpenAPI仕様書の分割管理システム
-- Python マージスクリプト
-- GitHub Actions 自動マージワークフロー
-
 ## アーキテクチャ
+
+### 主な機能
+- OpenAPI仕様書の分割管理システム（`openapi/`ディレクトリ）
+- Python マージスクリプト（`scripts/merge-openapi.py`）
+- GitHub Actions 自動マージワークフロー（`.github/workflows/merge-openapi.yml`）
 
 ![Architecture Diagram](src/architecture.svg)
 
